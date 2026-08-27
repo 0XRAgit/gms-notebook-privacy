@@ -97,6 +97,6 @@ Updates will be published on this page together with a revised "Last updated" da
 
 If you have questions about this Privacy Policy, contact:
 
-Developer: YOUR ARTHUR SAFARYAN
+Developer: ARTHUR SAFARYAN
 
-Email: YOUR code.0xra@gmail.com
+Email: code.0xra@gmail.com
